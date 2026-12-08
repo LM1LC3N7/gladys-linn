@@ -118,3 +118,4 @@ up to date at the end of every milestone.
   their description URL in Gladys).
 - The store validator (`npx github:GladysAssistant/integration-store .`)
   could not be run from the development session: to run before publishing.
+- 2026-12-08 — Logo: permitted; header logo of https://www.linn.co.uk (assets/dist/img/logo-black-horizontal.png); https://www.linn.co.uk/ca/terms-conditions only has sale terms, no clause forbidding the logo; holder read in the footer: Linn Products Limited.

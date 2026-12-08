@@ -40,3 +40,5 @@ The hardened XML parser (`src/openhome/xml.js`, made stricter here: a
 `DOCTYPE` is refused), the structure of the app, the volume cap rules and the
 handler wiring follow integrations of the same author, under the Apache
 License 2.0 of this repository.
+
+LINN and its logo are trademarks of Linn Products Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Linn Products Limited.

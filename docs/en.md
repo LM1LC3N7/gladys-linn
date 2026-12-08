@@ -148,3 +148,5 @@ sent.
 - No UPnP events: a change made on the player shows at the next read at the
   latest.
 - Never tested with a real device: the real answers may differ.
+
+LINN and its logo are trademarks of Linn Products Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Linn Products Limited.

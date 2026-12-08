@@ -71,3 +71,5 @@ the status and the decisions.
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices:
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+LINN and its logo are trademarks of Linn Products Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Linn Products Limited.

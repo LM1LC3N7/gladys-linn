@@ -153,3 +153,5 @@ si elle est déjà retirée, rien n'est envoyé.
 - Pas d'événements UPnP : un changement fait sur le lecteur apparaît au plus
   tard à la lecture suivante.
 - Jamais testé avec un vrai appareil : les réponses réelles peuvent différer.
+
+LINN et son logo sont des marques de Linn Products Limited. Cette intégration est non officielle, sans lien avec Linn Products Limited ni approuvée par Linn Products Limited.
