@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Linn (with its trademark notice)
@@ -64,7 +66,8 @@ the notes of the version's GitHub Release.
 - Devices neither created nor seen by the last search are forgotten.
 - "Check the players" answers within 25 s.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-linn/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-linn/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/LM1LC3N7/gladys-linn/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-linn/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-linn/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-linn/compare/v0.1.1...v0.1.2
